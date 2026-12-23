@@ -1,0 +1,8 @@
+Candidate ID,Role,Source,Stage,Skills Score 1-5,Culture/Values Score 1-5,Work Sample Score 1-5,Weighted Score,Decision,Owner,Next Step
+CAND-001 (EXAMPLE),Customer Support Specialist,Careers page,Work sample review,4,4,5,4.35,Advance,[Hiring manager],Schedule final interview
+CAND-002 (EXAMPLE),Customer Support Specialist,Employee referral,Structured interview,3,4,3,3.25,Hold,[Recruiter],Compare with other finalists
+CAND-003 (EXAMPLE),Operations Coordinator,Job board,Offer,4,5,4,4.25,Offer,[Hiring manager],Send written offer and confirm start date
+CAND-004 (EXAMPLE),Sales Development Representative,Recruiter,Structured interview,3,3,2,2.65,Decline,[Recruiter],Send respectful decline message
+CAND-005 (EXAMPLE),Sales Development Representative,Professional network,Screening call,4,3,3,3.40,Advance,[Sales lead],Send work sample exercise
+CAND-006 (EXAMPLE),Marketing Executive,Careers page,Reference check,5,4,4,4.40,Advance,[Hiring manager],Complete reference checks before offer
+CAND-007 (EXAMPLE),Bookkeeper (part-time),Employee referral,Applied,3,3,3,3.00,Review,[Finance lead],Schedule screening call

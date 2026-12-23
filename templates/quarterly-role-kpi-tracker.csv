@@ -1,0 +1,14 @@
+Role,KPI Name,Metric Type,Target,Actual,Attainment %,Weight %,Weighted Score,Status,Review Cadence
+Sales Development Representative,Qualified meetings booked (EXAMPLE),Higher is better,40,44,110.0,25,27.5,On track,Quarterly
+Sales Development Representative,Qualified pipeline value created USD (EXAMPLE),Higher is better,60000,54000,90.0,35,31.5,Watch,Monthly
+Sales Development Representative,CRM data completeness % (EXAMPLE),Higher is better,95,96,101.1,15,15.2,On track,Monthly
+Sales Development Representative,Lead response time in business hours (EXAMPLE),Lower is better,4,5,80.0,25,20.0,Off track,Weekly
+Operations Coordinator,On-time order fulfilment % (EXAMPLE),Higher is better,96,97,101.0,40,40.4,On track,Weekly
+Operations Coordinator,Process errors per 100 orders (EXAMPLE),Lower is better,2,2.5,80.0,30,24.0,Off track,Monthly
+Operations Coordinator,SOP documents reviewed and updated (EXAMPLE),Higher is better,6,6,100.0,30,30.0,On track,Quarterly
+Customer Support Specialist,First response time in business hours (EXAMPLE),Lower is better,2,1.8,111.1,30,33.3,On track,Weekly
+Customer Support Specialist,Customer satisfaction score (1-5) (EXAMPLE),Higher is better,4.5,4.6,102.2,40,40.9,On track,Monthly
+Customer Support Specialist,Tickets resolved on first contact % (EXAMPLE),Higher is better,70,63,90.0,30,27.0,Watch,Monthly
+Marketing Executive,Marketing-qualified leads (EXAMPLE),Higher is better,120,126,105.0,40,42.0,On track,Monthly
+Marketing Executive,Cost per qualified lead USD (EXAMPLE),Lower is better,35,38,92.1,30,27.6,Watch,Monthly
+Marketing Executive,Content pieces published (EXAMPLE),Higher is better,24,20,83.3,30,25.0,Off track,Monthly
